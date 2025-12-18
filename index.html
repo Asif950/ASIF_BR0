@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Hacked</title>
+  <style>
+    body {
+      background-color: #000;
+      color: #fff;
+      margin: 0;
+      font-family: monospace;
+      overflow-x: hidden;
+    }
+
+    #img {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      width: 300px;
+      height: 300px;
+      margin: 30px auto 10px auto;
+      border-radius: 50%;
+      overflow: hidden;
+      box-shadow: 0 0 30px 5px #66ff33, 0 0 20px 5px #66ff33;
+    }
+
+    #img img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      border-radius: 50%;
+    }
+
+    #About {
+      text-align: center;
+      color: #66ff33;
+      font-size: 26px;
+      margin-top: 30px;
+    }
+
+    .name-anim-container {
+      position: relative;
+      width: 100%;
+      height: 50px;
+      overflow: hidden;
+      margin-top: 30px;
+    }
+
+    .name-anim {
+      position: absolute;
+      white-space: nowrap;
+      font-size: 30px;
+      font-weight: bold;
+      color: #00ffff;
+      text-shadow: 0 0 10px #00ffff, 0 0 20px #00ffff;
+      animation: straightSlide 6s linear infinite;
+    }
+
+    @keyframes straightSlide {
+      0% {
+        left: -100%;
+      }
+      100% {
+        left: 100%;
+      }
+    }
+
+    #footer {
+      text-align: center;
+      margin-top: 80px;
+      font-size: 36px;
+      color: red;
+      font-family: 'Courier New', Courier, monospace;
+      text-shadow: 0 0 15px red, 0 0 30px #ff1f1f;
+      animation: glow 1.5s infinite alternate;
+    }
+
+    @keyframes glow {
+      from {
+        text-shadow: 0 0 10px red;
+      }
+      to {
+        text-shadow: 0 0 20px #ff1f1f, 0 0 40px red;
+      }
+    }
+
+    #flags {
+      text-align: center;
+      margin-top: 50px;
+    }
+
+    #flags img {
+      width: 200px;
+      margin: 10px;
+      border: 2px solid #fff;
+      border-radius: 10px;
+    }
+
+    #telegram {
+      text-align: center;
+      margin-top: 30px;
+    }
+
+    #telegram a {
+      font-size: 22px;
+      color: #000;
+      background-color: #00ff00;
+      text-decoration: none;
+      padding: 12px 24px;
+      border-radius: 10px;
+      font-weight: bold;
+      box-shadow: 0 0 15px #00ff00, 0 0 25px #00ff00;
+      transition: 0.3s;
+    }
+
+    #telegram a:hover {
+      background-color: #000;
+      color: #00ff00;
+      border: 2px solid #00ff00;
+      box-shadow: none;
+    }
+  </style>
+</head>
+<body onclick="playAudio()">
+
+  <audio id="myAudio" loop>
+    <source src="https://files.catbox.moe/ih86ux.mp3" type="audio/mpeg" />
+  </audio>
+
+  <div id="img">
+    <img src="https://i.postimg.cc/K82zcSjg/IMG-20250407-114113-128.jpg" alt="Image" />
+  </div>
+
+  <p id="About">
+    WelcomE To UCHI1A HaCKIng WORld
+  </p>
+
+  <!-- Name Animation -->
+  <div class="name-anim-container">
+    <div class="name-anim">Dev bY Asif Chowdury</div>
+  </div>
+
+  <div id="footer">
+     [ 𝐈𝐭𝐚𝐜𝐡𝐢 ]【𝐔𝐜𝐡𝐢𝐡𝐚】[<🇧🇩 🇵🇸>]
+  </div>
+
+  <div id="flags">
+    <img src="https://flagcdn.com/w320/bd.png" alt="Bangladesh Flag" />
+    <img src="https://flagcdn.com/w320/ps.png" alt="Palestine Flag" />
+  </div>
+
+<div id="telegram">
+    <a href="https://t.me/it4chi_uch1h4" target="_blank">Dm Me Telegram </a>
+  </div>
+
+
+  <div id="telegram">
+    <a href="https://t.me/link000076" target="_blank">Join Telegram Channel</a>
+  </div>
+
+  <script>
+    function playAudio() {
+      const audio = document.getElementById("myAudio");
+      if (audio.paused) {
+        audio.play();
+      }
+    }
+  </script>
+</body>
+</html>
